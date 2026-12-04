@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="app-token" content="__TOKEN__"><title>Mis propinas</title><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<body><main><header><div class="barra-tema"><button id="tema" type="button" class="secundario" aria-label="Activar tema oscuro" title="Activar tema oscuro" aria-pressed="false"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/></svg></button></div><p class="etiqueta">REGISTRO PERSONAL</p><h1>Mis propinas</h1><p>Cargá el monto al terminar tu turno.</p></header>
+
+<section><div class="cabecera"><h2>Resumen mensual</h2><label>Mes<input type="month" id="mes" required></label></div>
+<p id="mensaje" role="status" aria-live="polite"></p><p id="total" class="total"></p><p id="estadoResumen" role="status"></p>
+<div class="tabla"><table id="resumen"></table></div>
+</section>
+
+
+<footer>Uso local · Martes a domingo · Los bloques se reinician cada mes</footer></main>
+<dialog id="ventanaImporte" aria-labelledby="tituloImporte">
+<h2 id="tituloImporte">Registrar propina</h2><p id="fechaImporte"></p>
+<form id="formularioImporte">
+<label>Propina en pesos<input id="montoImporte" inputmode="decimal" placeholder="Ej.: 8500,50" required autocomplete="off" autofocus></label>
+<div class="acciones"><button id="guardarImporte" type="submit">Guardar propina</button><button id="cerrarImporte" type="button" class="secundario">Cancelar</button></div>
+</form>
+<p id="mensajeImporte" role="status" aria-live="polite"></p>
+<div id="conflictoImporte" hidden><p id="comparacionImporte"></p><button id="corregirImporte" type="button">Confirmar corrección</button></div>
+</dialog></body></html>

@@ -1,0 +1,13 @@
+# Salidas de compilación y dependencias descargadas
+**/target/
+**/build/
+**/app.jar
+**/lib/*.jar
+# Los datos existentes se conservan localmente; no agregar datos nuevos.
+**/datos/*.db
+**/datos/*.db-*
+**/datos/*.db.*
+# Configuración personal
+.idea/
+*.iml
+.DS_Store
